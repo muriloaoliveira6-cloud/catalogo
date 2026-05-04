@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Catálogo</title>
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Cinépolis</h1>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="catalogo.html">CATÁLOGO</a>
+    </nav>
+</header>
+
+<h2>Catálogo de Filmes</h2>
+
+<div class="catalogo">
+
+<div class="item">
+    <img src="IMG/michaelj.pg.jpg">
+    <h3>Michael</h3>
+    <p>Drama musical</p>
+    <p>R$ 150</p>
+    <button onclick="verDetalhe(0)">Ver detalhe</button>
+    <button onclick="adicionar(0)">Adicionar</button>
+</div>
+
+<div class="item">
+    <img src="IMG/devil.jpg">
+    <h3>O Diabo Veste Prada 2</h3>
+    <p>Comédia e moda</p>
+    <p>R$ 80</p>
+    <button onclick="verDetalhe(1)">Ver detalhe</button>
+    <button onclick="adicionar(1)">Adicionar</button>
+</div>
+
+<div class="item">
+    <img src="IMG/devoradores.jpg">
+    <h3>Devoradores de Estrelas</h3>
+    <p>Ficção científica</p>
+    <p>R$ 70</p>
+    <button onclick="verDetalhe(2)">Ver detalhe</button>
+    <button onclick="adicionar(2)">Adicionar</button>
+</div>
+
+</div>
+
+<h2>Carrinho</h2>
+<div id="carrinho"></div>
+
+<footer>
+    © 2026 - Desenvolvido por: Alexandre Brito, Fredson Rafael, Júlia Paim, Luma Souza e Murilo Assis.
+</footer>
+
+<script src="JS/script.js"></script>
+</body>
+</html>
